@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">QuickAnki</string>
+    <string name="accessibility_service_description">提供全局悬浮球英文划词提取与 Anki 静默制卡功能</string>
+    <string name="home_subtitle">轻量级全局英文划词与 Anki 静默制卡助手</string>
+
+    <!-- Phase 2: Floating Ball & Paragraph Picker -->
+    <string name="floating_ball_cd">QuickAnki 悬浮取词球，短按选择段落，拖拽松手精准取词</string>
+    <string name="paragraph_picker_title">选择英文段落</string>
+    <string name="paragraph_picker_subtitle">点击任意段落进入划词与制卡</string>
+    <string name="paragraph_picker_close_cd">关闭段落选择浮层</string>
+    <string name="paragraph_picker_empty_title">未检测到有效英文段落</string>
+    <string name="paragraph_picker_empty_desc">当前页面可能没有包含至少 2 个英文单词的可见文本，或内容处于受保护视图中。</string>
+    <string name="paragraph_picker_rescan">重新扫描</string>
+    <string name="drag_extract_empty_toast">落点未检测到有效英文段落，可轻点悬浮球列表选择</string>
+    <string name="paragraph_selected_preview_toast">已抓取段落：%1$s</string>
+
+    <!-- Phase 4: Interactive Token Bar & Lookup Bottom Sheet -->
+    <string name="lookup_sheet_title">划词制卡</string>
+    <string name="lookup_sheet_close_cd">关闭划词制卡底栏</string>
+    <string name="lookup_query_placeholder">点选单词或输入短语查询</string>
+    <string name="lookup_query_clear_cd">清空查询词</string>
+    <string name="lookup_query_search_cd">查询当前词条</string>
+    <string name="lookup_insert_sth">+ sth</string>
+    <string name="lookup_insert_sb">+ sb</string>
+    <string name="lookup_multi_select_label">组词</string>
+    <string name="lookup_hint_single_mode">点击单词查词 · 长按进入断续组词</string>
+    <string name="lookup_hint_multi_mode">组词模式：点选多个不连续词块组合短语</string>
+    <string name="lookup_phrase_detected">检测到短语：%1$s</string>
+    <string name="lookup_phrase_switch">切换</string>
+    <string name="lookup_lemma_candidates_label">词形原型</string>
+    <string name="lookup_duplicate_banner_title">牌组中已存在该词</string>
+    <string name="lookup_duplicate_append">追加例句/笔记到原卡</string>
+    <string name="lookup_duplicate_edit_in_anki">在 AnkiDroid 中编辑</string>
+    <string name="lookup_us_phonetic_prefix">美</string>
+    <string name="lookup_uk_phonetic_prefix">英</string>
+    <string name="lookup_play_audio_cd">播放美式真人发音</string>
+    <string name="lookup_loading_dict">正在并发查询词典…</string>
+    <string name="lookup_retry">重试</string>
+    <string name="lookup_empty_prompt">请点击上方句子中的单词或短语开始查词</string>
+    <string name="lookup_no_definitions">未找到匹配释义，可微调上方查询词重试</string>
+    <string name="lookup_definitions_header">勾选要写入卡片的释义</string>
+    <string name="lookup_note_expand_button">+ 添加笔记/延伸</string>
+    <string name="lookup_note_section_title">笔记 / 延伸（Notes）</string>
+    <string name="lookup_note_collapse_cd">折叠笔记输入框</string>
+    <string name="lookup_note_placeholder">输入记忆法、词根拆解或易混词辨析（换行将自动转为 &lt;br&gt;）</string>
+    <string name="lookup_ai_etymology_button">AI 词源/辨析</string>
+    <string name="lookup_ai_generating">生成中…</string>
+    <string name="lookup_preview_label">原句预览</string>
+    <string name="lookup_write_anki_button">写入 AnkiDroid</string>
+    <string name="lookup_writing_anki_button">写入中…</string>
+
+    <!-- Phase 5: Home Settings & Sandbox -->
+    <string name="home_section_permissions_title">权限与真机保活引导</string>
+    <string name="home_accessibility_label">无障碍取词服务</string>
+    <string name="home_accessibility_action">前往开启</string>
+    <string name="home_anki_permission_label">AnkiDroid 数据库读写权限</string>
+    <string name="home_anki_not_installed">未安装 AnkiDroid</string>
+    <string name="home_anki_permission_action">立即授权</string>
+    <string name="home_battery_label">电池优化白名单</string>
+    <string name="home_battery_action">去设置</string>
+    <string name="home_status_enabled">已就绪</string>
+    <string name="home_status_disabled">未开启</string>
+    <string name="home_restricted_settings_title">Android 13+ 受限设置解锁步骤</string>
+    <string name="home_restricted_settings_steps">1. 若无障碍开关灰显提示“受限设置”，先打开系统「应用信息」页。\n2. 点击右上角「⋮」更多菜单，选择「允许受限设置」并验证锁屏密码。\n3. 返回无障碍设置重新开启 QuickAnki 即可显示悬浮球。</string>
+    <string name="home_open_app_info">打开应用信息</string>
+    <string name="home_miui_keepalive_title">小米 MIUI / HyperOS 保活快捷入口</string>
+    <string name="home_miui_autostart">自启动管理</string>
+    <string name="home_miui_battery_unlimited">省电策略无限制</string>
+
+    <string name="home_section_anki_title">AnkiDroid 牌组与 6 槽位字段映射</string>
+    <string name="home_anki_refresh">刷新牌组与模板</string>
+    <string name="home_anki_deck_label">目标牌组（Deck）</string>
+    <string name="home_anki_model_label">笔记类型（Model）</string>
+    <string name="home_anki_unmapped">不映射（留空）</string>
+    <string name="home_slot_word">单词原型</string>
+    <string name="home_slot_phonetic">美式音标</string>
+    <string name="home_slot_definition">勾选释义</string>
+    <string name="home_slot_sentence">加粗原句</string>
+    <string name="home_slot_audio">真人发音</string>
+    <string name="home_slot_note">笔记/延伸（Notes）</string>
+    <string name="home_default_tags_label">默认卡片标签（空格分隔）</string>
+    <string name="home_ball_size_label">悬浮球尺寸：%1$d dp</string>
+    <string name="home_ball_alpha_label">悬浮球静置透明度：%1$d%%</string>
+
+    <string name="home_section_ai_sandbox_title">AI 词源配置与内置划词沙盒</string>
+    <string name="home_gemini_key_label">Gemini API Key（仅本地保存）</string>
+    <string name="home_gemini_key_placeholder">粘贴你的 Google AI Studio API Key</string>
+    <string name="home_gemini_key_toggle_cd">切换显示或隐藏 API Key</string>
+    <string name="home_sandbox_label">内置英文划词测试句（可自由编辑）</string>
+    <string name="home_sandbox_default_sentence">She picked the rare opportunity up immediately and never took her mentor\'s advice for granted.</string>
+    <string name="home_sandbox_launch_button">打开悬浮制卡底栏沙盒测试</string>
+</resources>

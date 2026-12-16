@@ -1,0 +1,6 @@
+{
+  "name": "QuickAnki",
+  "description": "轻量级全局英文划词与 Anki 静默制卡应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
